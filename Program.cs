@@ -96,7 +96,7 @@ static void FindTranslation(Dictionary<string, List<string>> MyDictionary)
     if (MyDictionary.TryGetValue(word, out List<string> translations))
     {
         Console.WriteLine($"\nПеревод слова \"{word}\":");
-        Console.WriteLine($" {string.Join("\n ", translations)}");        
+        Console.WriteLine($"{string.Join("\n ", translations)}");        
     }
     else 
     {
@@ -107,7 +107,7 @@ static void FindTranslation(Dictionary<string, List<string>> MyDictionary)
         if(translationsKeys.Any())
         { 
             Console.WriteLine($"\nПеревод слова \"{word}\":");
-            Console.WriteLine($" {string.Join("\n ", translationsKeys)}");            
+            Console.WriteLine($"{string.Join("\n ", translationsKeys)}");            
         }
         else
         { 
